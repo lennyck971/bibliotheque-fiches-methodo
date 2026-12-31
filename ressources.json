@@ -1,0 +1,52 @@
+{
+  "fiches": [
+    {
+      "id": "fiche-1",
+      "titre": "Structurer un oral ou une présentation",
+      "categorie": "presentations",
+      "dureeEstimee": "45 min",
+      "resume": "Guide pratique pour préparer efficacement un oral de soutenance, d'interrogation ou une présentation devant un public. Apprenez à structurer votre argumentation, gérer le temps et captiver l'auditoire.",
+      "etapes": [
+        "Définir clairement l'objectif et les destinataires",
+        "Choisir les 3 arguments principaux (règle du 3)",
+        "Structurer : introduction accrocheuse, développement progressif, conclusion mémorable",
+        "Préparer une transition fluide entre chaque partie",
+        "Entraîner avec chronomètre et ajuster le discours",
+        "Anticiper les questions possibles"
+      ],
+      "conseil": "Laissez toujours 10% de marge dans votre présentation pour imprévus. Privilégiez la clarté à l'embellissement."
+    },
+    {
+      "id": "fiche-2",
+      "titre": "Préparer une fiche de révision claire",
+      "categorie": "revisions",
+      "dureeEstimee": "60 min",
+      "resume": "Méthode pour transformer des pages de cours en fiches de révision synthétiques et efficaces. Optimisez votre temps d'étude grâce à la sélection intelligente de l'information.",
+      "etapes": [
+        "Relire et souligner uniquement les concepts-clés",
+        "Résumer chaque paragraphe en 1-2 phrases max",
+        "Utiliser des schémas, flèches et connecteurs logiques",
+        "Créer un glossaire des termes techniques",
+        "Mettre en gras les mots à retenir",
+        "Laisser des zones vides à compléter lors de la lecture active"
+      ],
+      "conseil": "Une fiche idéale tient sur une seule page A4 recto. Utilisez au moins 3 couleurs maximum pour distinguer hiérarchiquement l'information."
+    },
+    {
+      "id": "fiche-3",
+      "titre": "Organiser l'avancement d'un dossier de projet",
+      "categorie": "projets",
+      "dureeEstimee": "90 min",
+      "resume": "Approche structurée pour piloter un projet complexe ou un dossier administratif/méthodologique. Suivi des tâches, gestion des échéances et anticipation des blocages.",
+      "etapes": [
+        "Lister toutes les livrables attendus (WBS simplifié)",
+        "Estimer la durée de chaque tâche avec méthode PERT élémentaire",
+        "Planifier une revue hebdomadaire obligatoire",
+        "Créer un tableau de bord simple (task/fini/bloqué/en attente)",
+        "Identifier les tâches critiques à surveiller",
+        "Prévoir un plan B pour chaque échéance importante"
+      ],
+      "conseil": "Réunissez votre équipe maximum 15 min/semaine. Mieux vaut des communications courtes et fréquentes qu'une longue réunion mensuelle inefficace."
+    }
+  ]
+}

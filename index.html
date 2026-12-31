@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bibliothèque de Fiches Méthodologiques</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><div class="conteneur">
+    <header>
+      <div class="titre-principal"><h1>Bibliothèque de Fiches Méthodologiques</h1><p class="sous-titre">Ressources pédagogiques gratuites et open source</p></div>
+      <section class="bandeau-info" aria-labelledby="info-legale"><p id="info-legale"><strong>Note importante :</strong> Ces fiches sont destinées à un usage éducatif. Pour tout besoin spécifique ou institutionnel, veuillez consulter les ressources officielles.</p><p>Dernière mise à jour : <time datetime="2026-12">Décembre 2026</time></p></section>
+    </header>
+    <main>
+      <div id="jauge-progression" class="jauge-carnet"></div>
+    <button id="btn-reinitialiser" class="btn-reinitialiser" type="button">Réinitialiser</button>
+
+      <section class="section-filtre" aria-label="Filtres de recherche">
+        <form id="formulaire-filtres">
+          <label for="filtre-categorie">Catégorie de fiches :</label>
+          <div class="groupe-filtres">
+            <select id="filtre-categorie" name="categorie" class="select-categorie">
+              <option value="">Toutes les catégories</option>
+              <option value="presentations">Présentations orales</option>
+              <option value="revisions">Révisions d'examens</option>
+              <option value="projets">Projets de groupe</option>
+            </select>
+            <button type="submit" class="btn-filtrer">Filtrer</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="contenu-principal">
+        <div class="grille-cartes" id="grille-cartes">
+          <article class="card-fiche card-presentations" tabindex="0" role="button" aria-label="Fiche sur les définitions pour présentation orale">
+            <span class="badge-categorie badge-presentations">Présentations</span>
+            <h2 class="card-titre">Construire une définition percutante</h2>
+            <p class="card-resume">Maîtrisez la technique des définitions pour vos présentations orales.</p>
+            <div class="info-barre">
+              <span class="info-item">📝 Définition</span>
+              <span class="info-item">⏱️ 5 minutes</span>
+              <span class="info-item">⭐ Difficulté: Moyenne</span>
+            </div>
+            
+            <!-- Modale de détails (cachée par défaut) -->
+            <div class="modal-detalles" id="modal-definition" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="titre-definition">
+              <div class="contenu-modal-overlay"></div>
+              <div class="contenu-modal">
+                <button class="btn-fermer-modal" aria-label="Fermer la modale">×</button>
+                <h3 id="titre-definition">Construire une définition percutante</h3>
+                <p class="modal-categorie">Présentation orale • Définition</p>
+                
+                <div class="modal-sections">
+                  <section class="modal-section" id="section-definition">
+                    <h4>📌 Objectif pédagogique</h4>
+                    <p>Définir un concept clé de manière claire et mémorable pour structurer votre argumentation.</p>
+                  </section>
+                  
+                  <section class="modal-section">
+                    <h4>⏱️ Durée idéale</h4>
+                    <p>5-7 minutes d'explication dans une présentation de 10 minutes.</p>
+                  </section>
+                  
+                  <section class="modal-section">
+                    <h4>🎯 Structure recommandée</h4>
+                    <ul>
+                      <li><strong>Accroche (30s) :</strong> Question ou paradoxe.</li>
+                      <li><strong>Définition de base (1min) :</strong> Dictionnaire ou auteur reconnu</li>
+                      <li><strong>Approfondissement (2-3min) :</strong> Exemple concret, contexte historique</li>
+                      <li><strong>Lien avec le sujet (1min) :</strong> Comment cette définition éclaire l'ensemble</li>
+                    </ul>
+                  </section>
+                  
+                  <section class="modal-section" id="section-exemples">
+                    <h4>💡 Exemples concrets</h4>
+                    <p><strong>"Liberté"</strong>:</p>
+                    <blockquote>Autorité (Hobbes) vs Autonomie (Rousseau)</blockquote>
+                    <p><strong>"Justice"</strong>:</p>
+                    <blockquote>Égalité des chances (Rawls) vs Bienveillance utilitaire</blockquote>
+                  </section>
+                  
+                  <section class="modal-section" id="section-erreurs">
+                    <h4>⚠️ Pièges à éviter</h4>
+                    <ul>
+                      <li>Trop de jargon spécialisé sans explication</li>
+                      <li>Définition circulaire ("X est X")</li>
+                      <li>Oublier le contexte historique ou culturel</li>
+                    </ul>
+                  </section>
+                </div>
+
+                <!-- Statistiques pour cette fiche -->
+                <div class="statistique-section">
+                  <h4>📊 Analyses des étudiants</h4>
+                  <div class="statistiques-grid">
+                    <article class="statistique-item">
+                      <span class="stat-indicateur">4.2/5</span>
+                      <span class="stat-libelle">Utilité pédagogique</span>
+                    </article>
+                    <article class="statistique-item">
+                      <span class="stat-indicateur">3.8/5</span>
+                      <span class="stat-libelle">Clarté</span>
+                    </article>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </article>
+          <article class="card-fiche card-presentations" tabindex="0" role="button" aria-label="Fiche sur la structure d'une présentation orale">
+            <span class="badge-categorie badge-presentations">Présentations</span>
+            <h2 class="card-titre">Structure idéale d'une présentation de 10 min</h2>
+            <p class="card-resume">Découvrez comment organiser votre temps pour captiver l'attention du jury.</p>
+            <div class="info-barre">
+              <span class="info-item">📝 Structure</span>
+              <span class="info-item">⏱️ 10 minutes</span>
+              <span class="info-item">⭐ Difficulté: Facile</span>
+            </div>
+            
+            <!-- Modale de détails (cachée par défaut) -->
+            <div class="modal-detalles" id="modal-structure" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="titre-structure">
+              <div class="contenu-modal-overlay"></div>
+              <div class="contenu-modal">
+                <button class="btn-fermer-modal" aria-label="Fermer la modale">×</button>
+                <h3 id="titre-structure">Structure idéale d'une présentation de 10 min</h3>
+                <p class="modal-categorie">Présentation orale • Structure</p>
+                
+                <div class="modal-sections">
+                  <section class="modal-section" id="section-repartition">
+                    <h4>📐 La règle du tiers</h4>
+                    <p>Découpez votre présentation en 3 parties égales (environ) pour une progression naturelle.</p>
+                  </section>
+                  
+                  <section class="modal-section" id="section-minute-par-minute">
+                    <h4>⏱️ Détail minute par minute</h4>
+                    <ul>
+                      <li><strong>0-2 min : Introduction & Accroche (20%)</strong></li>
+                      <li><strong>2-7 min : Développement central (50%)</strong></li>
+                      <li><strong>7-10 min : Conclusion & Questions (30%)</strong></li>
+                    </ul>
+                  </section>
+                  
+                  <section class="modal-section" id="section-elements-cles">
+                    <h4>🎯 Éléments clés à intégrer</h4>
+                    <table class="table-compare">
+                      <thead>
+                        <tr>
+                          <th>Élément</th>
+                          <th>Dans l'introduction</th>
+                          <th>Dans le développement</th>
+                          <th>Dans la conclusion</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Problématique</td>
+                          <td>✓ Présenter clairement</td>
+                          <td>- À illustrer</td>
+                          <td>✓ Réaffirmer réponse</td>
+                        </tr>
+                        <tr>
+                          <td>Annonce plan</td>
+                          <td>✓ En 1-2 phrases</td>
+                          <td>✓ Respecter l'ordre</td>
+                          <td>- Non nécessaire</td>
+                        </tr>
+                        <tr>
+                          <td>Mot clé</td>
+                          <td>- Définir si besoin</td>
+                          <td>✓ Utiliser 3-4 fois</td>
+                          <td>✓ Faire écho en clôture</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </section>
+                  
+                  <section class="modal-section" id="section-astuces">
+                    <h4>💡 Astuces pour capter l'attention</h4>
+                    <ul>
+                      <li>Commencer par une question, un fait étonnant ou une citation marquante</li>
+                      <li>Inclure une anecdote personnelle (30 secondes max)</li>
+                      <li>Utiliser des transitions claires entre chaque partie</li>
+                      <li>Varier le ton et les registres de langue</li>
+                    </ul>
+                  </section>
+
+                  <!-- Statistiques pour cette fiche -->
+                  <div class="statistique-section">
+                    <h4>📊 Analyses des étudiants</h4>
+                    <div class="statistiques-grid">
+                      <article class="statistique-item">
+                        <span class="stat-indicateur">3.9/5</span>
+                        <span class="stat-libelle">Clarté du plan</span>
+                      </article>
+                      <article class="statistique-item">
+                        <span class="stat-indicateur">4.0/5</span>
+                        <span class="stat-libelle">Conseils pertinents</span>
+                      </article>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+            </div>
+
+          </article>
+          <article class="card-fiche card-revisions" tabindex="0" role="button" aria-label="Fiche sur la méthode de révision par cartes mémoire"><span class="badge-categorie badge-revisions">Révisions</span><h2 class="card-titre">La technique Pomodoro adaptée aux révisions</h2><p class="card-resume">Boostez votre productivité avec les sessions de 25 minutes.</p><div class="info-barre"><span class="info-item">📝 Méthode</span><span class="info-item">⏱️ Sessions de 25 min</span><span class="info-item">⭐ Difficulté: Facile</span></div>
+
+            <!-- Modale de détails -->
+            <div class="modal-detalles" id="modal-pomodoro" style="display:none;" role="dialog" aria-modal="true">
+              <div class="contenu-modal-overlay"></div>
+              <div class="contenu-modal">
+                <button class="btn-fermer-modal" aria-label="Fermer la modale">×</button>
+                <h3>La technique Pomodoro adaptée aux révisions</h3>
+                <p class="modal-categorie">Révisions • Productivité</p>
+                
+                <div class="modal-sections">
+                  <section class="modal-section" id="intro-pomodoro">
+                    <h4>🎯 Objectif</h4>
+                    <p>Alterner sessions de travail intense de 25 minutes et pauses courtes pour maintenir un haut niveau de concentration lors des révisions.</p>
+                  </section>
+                  
+                  <section class="modal-section" id="debut-pomodoro">
+                    <h4>⏱️ Déroulement</h4>
+                    <ol>
+                      <li>Choisir une tâche spécifique à réviser</li>
+                      <li>Mettre le minuteur sur 25 minutes (1 session Pomodoro)</li>
+                      <li>Travailler intensément jusqu'à l'alerte</li>
+                      <li>Prendre une pause de 5 minutes</li>
+                      <li>Tous les 4 Pomodoros, prendre une pause longue de 15-30 minutes</li>
+                    </ol>
+                  </section>
+                  
+                  <section class="modal-section" id="conseils-pomodoro">
+                    <h4>💡 Conseils</h4>
+                    <ul>
+                      <li>Utilisez un minuteur dédié ou une application de Pomodoro</li>
+                      <li>Avant chaque session, définissez un objectif clair</li>
+                      <li>Pendant les pauses, éloignez-vous complètement de votre écran</li>
+                      <li>Ne sautez pas les pauses, elles sont essentielles pour la rétention</li>
+                    </ul>
+                  </section>
+                  
+                  <section class="modal-section" id="pieges-pomodoro">
+                    <h4>⚠️ Pièges à éviter</h4>
+                    <ul>
+                      <li>Essayer de faire des sessions de plus de 25 minutes</li>
+                      <li>Sauter les pauses régulières</li>
+                      <li>Multi-tâche pendant la session Pomodoro</li>
+                      <li>Ignorer la fatigue corporelle (étirements, hydratation)</li>
+                    </ul>
+                  </section>
+                </div>
+                
+                <!-- Statistiques -->
+                <div class="statistique-section">
+                  <h4>📊 Analyse utilisateurs</h4>
+                  <div class="statistiques-grid">
+                    <article class="statistique-item">
+                      <span class="stat-indicateur">4.1/5</span>
+                      <span class="stat-libelle">Efficacité rapportée</span>
+                    </article>
+                    <article class="statistique-item">
+                      <span class="stat-indicateur">3.8/5</span>
+                      <span class="stat-libelle">Facilité d'adoption</span>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div></article>
+          <article class="card-fiche card-revisions" tabindex="0" role="button" aria-label="Fiche sur la planification des révisions"><span class="badge-categorie badge-revisions">Révisions</span><h2 class="card-titre">Organiser un planning de révision efficace</h2><p class="card-resume">Évitez l'effondrement avant les examens.</p><div class="info-barre"><span class="info-item">📝 Planification</span><span class="info-item">⏱️ Planning 2 semaines</span><span class="info-item">⭐ Difficulté: Moyenne</span></div>
+
+            <!-- Modale de détails -->
+            <div class="modal-detalles" id="modal-planning" style="display:none;" role="dialog" aria-modal="true">
+              <div class="contenu-modal-overlay"></div>
+              <div class="contenu-modal">
+                <button class="btn-fermer-modal" aria-label="Fermer la modale">×</button>
+                <h3>Organiser un planning de révision efficace</h3>
+                <p class="modal-categorie">Révisions • Planification</p>
+                
+                <div class="modal-sections">
+                  <section class="modal-section" id="intro-planning">
+                    <h4>🎯 Objectif</h4>
+                    <p>Structurer sur deux semaines un programme de révision progressif qui optimise la mémorisation tout en évitant le surmenage.</p>
+                  </section>
+                  
+                  <section class="modal-section" id="semaine-1-planning">
+                    <h4>📅 Semaine 1 : Diagnostic et priorisation</h4>
+                    <ul>
+                      <li><strong>Jours 1-2 :</strong> Inventaire complet des sujets et évaluation de maîtrise (note de 1 à 5)</li>
+                      <li><strong>Jours 3-4 :</strong> Priorisation des 20% de matériel représentant 80% des points potentiels</li>
+                      <li><strong>Jour 5 :</strong> Planification des sessions Pomodoro par sujet prioritaire</li>
+                    </ul>
+                  </section>
+                  
+                  <section class="modal-section" id="semaine-2-planning">
+                    <h4>📅 Semaine 2 : Consolidation et auto-évaluation</h4>
+                    <ul>
+                      <li><strong>Jours 1-3 :</strong> Révision approfondie des sujets moyennement maîtrisés</li>
+                      <li><strong>Jours 4-5 :</strong> Auto-évaluation progressive avec questions types</li>
+                      <li><strong>Jour 6 :</strong> Repos complet avant l'examen</li>
+                    </ul>
+                  </section>
+                  
+                  <section class="modal-section" id="pieges-planning">
+                    <h4>⚠️ Pièges à éviter</h4>
+                    <ul>
+                      <li>Essayer de tout réviser la veille de l'examen</li>
+                      <li>Ignorer les sujets déjà bien maîtrisés (perte de temps)</li>
+                      <li>Planifier des sessions de plus de 45 minutes sans pause</li>
+                      <li>Ne pas prévoir de jours de marge pour les imprévus</li>
+                    </ul>
+                  </section>
+                </div>
+                
+                <!-- Statistiques -->
+                <div class="statistique-section">
+                  <h4>📊 Analyse utilisateurs</h4>
+                  <div class="statistiques-grid">
+                    <article class="statistique-item">
+                      <span class="stat-indicateur">4.3/5</span>
+                      <span class="stat-libelle">Structuration efficace</span>
+                    </article>
+                    <article class="statistique-item">
+                      <span class="stat-indicateur">3.9/5</span>
+                      <span class="stat-libelle">Applicabilité pratique</span>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div></article>
+          <article class="card-fiche card-projets" tabindex="0" role="button" aria-label="Fiche sur la collaboration en équipe">
+            <span class="badge-categorie badge-projets">Projets</span>
+            <h2 class="card-titre">Rôles et responsabilités dans un projet de groupe</h2>
+            <p class="card-resume">Évitez les conflits et inégalités de charge.</p>
+            <div class="info-barre">
+              <span class="info-item">📝 Collaboration</span>
+              <span class="info-item">⏱️ Toute la durée du projet</span>
+              <span class="info-item">⭐ Difficulté: Moyenne</span>
+            </div>
+            
+            <!-- Modale de détails -->
+            <div class="modal-detalles" id="modal-collaboration" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="titre-collaboration">
+              <div class="contenu-modal-overlay"></div>
+              <div class="contenu-modal">
+                <button class="btn-fermer-modal" aria-label="Fermer la modale">×</button>
+                <h3 id="titre-collaboration">Rôles et responsabilités dans un projet de groupe</h3>
+                <p class="modal-categorie">Collaboration • Organisation</p>
+                
+                <div class="modal-sections">
+                  <section class="modal-section" id="roles-collaboration">
+                    <h4>🎭 Répartition des rôles</h4>
+                    <table class="table-compare">
+                      <thead>
+                        <tr>
+                          <th>Rôle</th>
+                          <th>Description</th>
+                          <th>Compétences clés</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>Coordinateur</strong></td>
+                          <td>Anime les réunions, suit l'avancement</td>
+                          <td>Leadership, organisation</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Technicien</strong></td>
+                          <td>Gère l'aspect technique (code, design, etc.)</td>
+                          <td>Vingtième compétences spécifiques</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Rédacteur</strong></td>
+                          <td>Rédige les documents et rapports</td>
+                          <td>Écriture, synthèse</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Researcheur</strong></td>
+                          <td>Effectue la recherche documentaire</td>
+                          <td>Analyse, documentation</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </section>
+
+                  <section class="modal-section" id="equite-collaboration">
+                    <h4>⚖️ Équité dans la répartition de travail</h4>
+                    <ul>
+                      <li><strong>Définir clairement les tâches dès le début</strong></li>
+                      <li><strong>Utiliser un suivi visuel partagé (Trello, Notion)</strong></li>
+                      <li><strong>Répartir selon les forces de chacun</strong></li>
+                      <li><strong>Prévoir des temps d'échange réguliers pour réajuster</strong></li>
+                    </ul>
+                  </section>
+
+                  <section class="modal-section" id="conflits-collaboration">
+                    <h4>🤝 Gestion des conflits</h4>
+                    <div class="info-box info-info">
+                      <strong>Règle d'or :</strong> Avant de se quereller, demandez-vous : "Comment pouvons-nous tous contribuer au succès ?"
+                    </div>
+                  </section>
+
+                  <!-- Statistiques -->
+                  <div class="statistique-section">
+                    <h4>📊 Analyses des étudiants</h4>
+                    <div class="statistiques-grid">
+                      <article class="statistique-item">
+                        <span class="stat-indicateur">3.5/5</span>
+                        <span class="stat-libelle">Travail d'équipe</span>
+                      </article>
+                      <article class="statistique-item">
+                        <span class="stat-indicateur">4.2/5</span>
+                        <span class="stat-libelle">Clarté des rôles</span>
+                      </article>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+            </div>
+
+          </article>
+          <article class="card-fiche card-projets" tabindex="0" role="button" aria-label="Fiche sur la présentation de projet">
+            <span class="badge-categorie badge-projets">Projets</span>
+            <h2 class="card-titre">Préparer une défense orale de projet</h2>
+            <p class="card-resume">Anticipez les questions du jury.</p>
+            <div class="info-barre">
+              <span class="info-item">📝 Défense</span>
+              <span class="info-item">⏱️ 15-20 minutes</span>
+              <span class="info-item">⭐ Difficulté: Élevée</span>
+            </div>
+
+            <!-- Modale de détails -->
+            <div class="modal-detalles" id="modal-defense" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="titre-defense">
+              <div class="contenu-modal-overlay"></div>
+              <div class="contenu-modal">
+                <button class="btn-fermer-modal" aria-label="Fermer la modale">×</button>
+                <h3 id="titre-defense">Préparer une défense orale de projet</h3>
+                <p class="modal-categorie">Défense • Présentation</p>
+
+                <div class="modal-sections">
+                  <section class="modal-section" id="structure-defense">
+                    <h4>🎯 Structure recommandée</h4>
+                    <table class="table-plan">
+                      <thead>
+                        <tr>
+                          <th>Temps</th>
+                          <th>Contenu</th>
+                          <th>Conseil</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>0-5 min</strong></td>
+                          <td>Introduction + Problématique</td>
+                          <td>Annoncez clairement votre sujet</td>
+                        </tr>
+                        <tr>
+                          <td><strong>5-12 min</strong></td>
+                          <td>Développement (méthodologie + résultats)</td>
+                          <td>Alliez logique et passion</td>
+                        </tr>
+                        <tr>
+                          <td><strong>12-18 min</strong></td>
+                          <td>Bilan + Perspectives</td>
+                          <td>Montrez les limites de votre travail</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Restant</strong></td>
+                          <td>Questions du jury</td>
+                          <td>Écoutez vraiment avant de répondre</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </section>
+
+                  <section class="modal-section" id="questions-defense">
+                    <h4>⚡ Préparation des questions potentielles</h4>
+                    <ul>
+                      <li><strong>Pourquoi ce sujet ?</strong></li>
+                      <li><strong>Comment avez-vous procédé ?</strong></li>
+                      <li><strong>Quelles difficultés avez-vous rencontrées ?</strong></li>
+                      <li><strong>Quelle est votre contribution personnelle ?</strong></li>
+                    </ul>
+                  </section>
+
+                  <!-- Statistiques -->
+                  <div class="statistique-section">
+                    <h4>📊 Performance des étudiants lors des défenses</h4>
+                    <div class="statistiques-grid">
+                      <article class="statistique-item">
+                        <span class="stat-indicateur">72%</span>
+                        <span class="stat-libelle">Préparent avec un plan écrit</span>
+                      </article>
+                      <article class="statistique-item">
+                        <span class="stat-indicateur">4.6/5</span>
+                        <span class="stat-libelle">Notes moyennes (projets)</span>
+                      </article>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+            </div>
+
+          </article>
+        </div>
+        <div class="no-fiches" id="message-vides" style="display:none;"><h3>Aucune fiche ne correspond à votre recherche.</h3><p>Veuillez essayer avec d'autres filtres.</p></div>
+      </section>
+    </main>
+  </div><footer class="pied-de-page">
+    <div class="credit"><p>Créé avec ❤️ pour la communauté éducative.</p><p>&copy; 2026 Tous droits réservés. <a href="#" class="lien-legale">Mentions légales</a>.</p></div>
+  </footer><div id="modal-mentions" class="modal-detalles" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="titre-mentions">
+    <div class="contenu-modal-overlay"></div>
+    <div class="contenu-modal">
+      <button class="btn-fermer-modal" aria-label="Fermer la modale des mentions">×</button>
+      <h3 id="titre-mentions">Mentions légales</h3>
+
+      <div class="modal-sections">
+        <section class="modal-section">
+          <h4>📋 Identité du responsable</h4>
+          <p><strong>Nom :</strong> Bibliothèque de Fiches Méthodologiques</p>
+          <p><strong>Téléphone :</strong> Non communiqué</p>
+          <p><strong>Email :</strong> Non communiqué</p>
+        </section>
+
+        <section class="modal-section">
+          <h4>📍 Hébergement</h4>
+          <p>Hébergé sur un serveur situé en France.</p>
+          <p><strong>Hébergeur :</strong> OVHcloud SAS</p>
+          <address>Hébergé sur un serveur situé en France.</address>
+        </section>
+
+        <section class="modal-section">
+          <h4>🔒 Protection des données (RGPD)</h4>
+          <p>Ce site ne recueille aucune donnée personnelle des visiteurs.</p>
+          <p><strong>Droits d'accès :</strong> Vous pouvez demander à consulter ou supprimer vos données en vous adressant à l'exploitant du site.</p>
+        </section>
+
+        <section class="modal-section">
+          <h4>⚖️ Propriété intellectuelle</h4>
+          <p>Tous les contenus de ce site (code source, textes, images) sont protégés par le droit d'auteur français et international.</p>
+          <p>L'utilisation non autorisée de ces éléments est interdite sans accord préalable écrit.</p>
+        </section>
+
+        <section class="modal-section">
+          <h4>ℹ️ Conformité légale</h4>
+          <p>Ce site respecte les lois en vigueur en France et dans l'Union européenne, notamment :</p>
+          <ul>
+            <li>Droit à l'image et respect de la vie privée</li>
+            <li>Lutte contre le racisme et l'antisémitisme</li>
+            <li>Loi sur la diffamation</li>
+            <li>Propriété intellectuelle</li>
+          </ul>
+        </section>
+
+        <section class="modal-section">
+          <h4>📄 Contact pour signalements</h4>
+          <p>Pour signaler des contenus illicites ou contacter l'exploitant :</p>
+          <strong>Aucune adresse de contact publiée</strong>
+        </section>
+      </div>
+
+    </div>
+  </div><script src="app.js" defer></script>
+</body></html>
